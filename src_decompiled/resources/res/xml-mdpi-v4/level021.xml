@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<level>
+    <begin
+        x="45"
+        y="73"/>
+    <end
+        x="339"
+        y="193"/>
+    <holes count="12">
+        <hole
+            x="27"
+            y="182"/>
+        <hole
+            x="145"
+            y="81"/>
+        <hole
+            x="179"
+            y="26"/>
+        <hole
+            x="108"
+            y="294"/>
+        <hole
+            x="224"
+            y="277"/>
+        <hole
+            x="300"
+            y="199"/>
+        <hole
+            x="333"
+            y="151"/>
+        <hole
+            x="377"
+            y="56"/>
+        <hole
+            x="439"
+            y="51"/>
+        <hole
+            x="452"
+            y="195"/>
+        <hole
+            x="446"
+            y="290"/>
+        <hole
+            x="345"
+            y="296"/>
+    </holes>
+    <background no="0"/>
+</level>

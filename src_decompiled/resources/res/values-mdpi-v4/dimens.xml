@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="loading_width">86px</dimen>
+    <dimen name="loading_height">148px</dimen>
+    <dimen name="loading_position_x">334px</dimen>
+    <dimen name="loading_position_y">48px</dimen>
+</resources>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="a">
+        <item>11</item>
+        <item>338</item>
+        <item>-23</item>
+    </array>
+    <array name="b">
+        <item>-201</item>
+        <item>225</item>
+        <item>0</item>
+    </array>
+    <array name="c">
+        <item>-273</item>
+        <item>44</item>
+        <item>-40</item>
+    </array>
+    <array name="d">
+        <item>145</item>
+        <item>81</item>
+        <item>-16</item>
+    </array>
+    <array name="e">
+        <item>38</item>
+        <item>-20</item>
+        <item>17</item>
+    </array>
+    <array name="f">
+        <item>215</item>
+        <item>332</item>
+        <item>50</item>
+    </array>
+    <array name="g">
+        <item>442</item>
+        <item>349</item>
+        <item>-7</item>
+    </array>
+    <array name="h">
+        <item>534</item>
+        <item>310</item>
+        <item>17</item>
+    </array>
+    <array name="i">
+        <item>429</item>
+        <item>0</item>
+        <item>41</item>
+    </array>
+    <array name="j">
+        <item>546</item>
+        <item>-11</item>
+        <item>8</item>
+    </array>
+    <array name="k">
+        <item>339</item>
+        <item>193</item>
+        <item>33</item>
+    </array>
+</resources>

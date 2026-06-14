@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="str_msg_continue">?</string>
+    <string name="str_msg_quit">?</string>
+    <string name="str_btn_resume"></string>
+    <string name="str_btn_quit"></string>
+    <string name="str_level_caption">Level %d completed</string>
+    <string name="str_level_time"></string>
+    <string name="str_level_attempt"></string>
+    <string name="str_total_time"></string>
+    <string name="str_total_attempt"></string>
+    <string name="str_rank_caption"></string>
+    <string name="str_no_sensor">Teeter requires a G-Sensor (accelerometer) on the phone to play. Your phone does not have this feature. Teeter will now close.</string>
+    <string name="str_time" formatted="false">%02d:%02d:%02d</string>
+    <string name="ap_prot_err"> HTC </string>
+</resources>

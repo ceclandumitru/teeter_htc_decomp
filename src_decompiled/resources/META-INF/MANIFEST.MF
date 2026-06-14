@@ -1,0 +1,621 @@
+Manifest-Version: 1.0
+Created-By: 1.6.0_26 (Sun Microsystems Inc.)
+
+Name: res/xml-xhdpi/level031.xml
+SHA1-Digest: +3XuKWicW4YRbppnFEB2Bb4Vxjc=
+
+Name: res/drawable-xhdpi/splash_0036.jpg
+SHA1-Digest: Xoa5AXbiuiQzP1O9+ljAaDDvO6I=
+
+Name: res/drawable-xhdpi/hole_anim_007.jpg
+SHA1-Digest: +e0Z3i9gL7j068oQ/Mq493/hOLQ=
+
+Name: res/xml-mdpi/level016.xml
+SHA1-Digest: tfgMUwsr2hBo31stVrHhcXVSQeE=
+
+Name: res/drawable-xhdpi/hole_anim_005.jpg
+SHA1-Digest: BFgvOZuB7/OQjpfgo/WuHS7HIP4=
+
+Name: res/xml-mdpi/level010.xml
+SHA1-Digest: tRA0ZKJ0HYWudmnLaXU/4mtRBAY=
+
+Name: res/drawable-xhdpi/splash_0048.jpg
+SHA1-Digest: xkpymBb1dJ1W9OmDqIUgVmFP1jk=
+
+Name: res/xml-mdpi/level020.xml
+SHA1-Digest: TBhZo1EieEbWdzihNtzAJXNQ1r8=
+
+Name: res/drawable-xhdpi/splash_0039.jpg
+SHA1-Digest: 47zK4AFQUi50S806dZRPYgST1ug=
+
+Name: res/drawable-xhdpi/splash_0043.jpg
+SHA1-Digest: yAdxncwZIse11VNFtz7urN77pFQ=
+
+Name: res/drawable-xhdpi/hole.jpg
+SHA1-Digest: SHl1u2D5pwr3vJeKzR8d85ehPsw=
+
+Name: res/drawable-xhdpi/splash_0018.jpg
+SHA1-Digest: Evi0X2BNfT0glyYlSX66rtL/AV4=
+
+Name: res/xml-xhdpi/level004.xml
+SHA1-Digest: c448OJXvsFdWGXgbvKQL6/ID/So=
+
+Name: res/xml-mdpi/level013.xml
+SHA1-Digest: tv5X+1tDVZICWI+94dU6bNwyLPE=
+
+Name: res/drawable-xhdpi/hole_anim_012.jpg
+SHA1-Digest: vJFCVbAhvlhQDCd7ghG8Uwi0Y+k=
+
+Name: res/drawable-xhdpi/splash_0024.jpg
+SHA1-Digest: VOva83Lxev2GfjCMAsN83huQmGU=
+
+Name: res/drawable-xhdpi/hole_anim_006.jpg
+SHA1-Digest: zSPbE5IEIhlVAYe7OXfHKcW6itE=
+
+Name: res/raw/hole.ogg
+SHA1-Digest: gmnL3k5VOvh5OK97IT9e2zu/Vrc=
+
+Name: res/xml-mdpi/level009.xml
+SHA1-Digest: HXGelVd6+blCJt6zfibR/PHl5FQ=
+
+Name: res/drawable-xhdpi/splash_0021.jpg
+SHA1-Digest: bFdj8jGzBumoP+ickuBRXQx0H2U=
+
+Name: res/drawable-xhdpi/splash_0045.png
+SHA1-Digest: DJ+ILGpQLM6/db92ta3bEAYk5rY=
+
+Name: res/drawable-xhdpi/hole_anim_015.jpg
+SHA1-Digest: c9OwOoVAF+xPpfFUYkkoHVvWW88=
+
+Name: res/xml-xhdpi/level020.xml
+SHA1-Digest: RrEPThtjqU8TgSryFIza7ale0Ho=
+
+Name: res/drawable-xhdpi/hole_anim_016.png
+SHA1-Digest: yk6OxjrKpSvGE4w+9YLWMqaBx6w=
+
+Name: res/drawable-xhdpi/hole_anim_017.png
+SHA1-Digest: cvt2vj7RiobZfI1RO+Sg6vd1W/o=
+
+Name: res/xml-xhdpi/level021.xml
+SHA1-Digest: La3xAPRpKIWOQexYHStlVcDKUkE=
+
+Name: res/xml/config_qhd.xml
+SHA1-Digest: 8zF+gFWb3Wr80pB1sKUHRKbW00g=
+
+Name: res/drawable-xhdpi/splash_0054.png
+SHA1-Digest: LuQ6y6mmwkm+kH+Alcb/7j3alsE=
+
+Name: res/drawable-xhdpi/splash_0042.jpg
+SHA1-Digest: Qu6+LGLz9LDZJ5J1uzWscy0+2ds=
+
+Name: res/drawable-xhdpi/splash_0017.jpg
+SHA1-Digest: eRIWjUlO1TWnPPUO4B7lsR1cQg4=
+
+Name: res/layout/layout01.xml
+SHA1-Digest: GdDX1EVjfEYlXBiqJgGmsMlVi3s=
+
+Name: res/drawable-xhdpi/splash_0038.jpg
+SHA1-Digest: azVtMFZNzabQj7YBfI5K8tNdcsI=
+
+Name: res/drawable-xhdpi/hole_anim_001.jpg
+SHA1-Digest: sNjJSEaoMGgZMwdmXKuXqpt8vDE=
+
+Name: res/xml-xhdpi/level022.xml
+SHA1-Digest: SCT3lOiXvLoeWntWvEhlgsz065w=
+
+Name: res/drawable-xhdpi/splash_0040.jpg
+SHA1-Digest: rkPGE9ujRLjZDRI9V5ORTlFIQGU=
+
+Name: res/xml-xhdpi/level030.xml
+SHA1-Digest: NET0ilZlsrz1XryNsxN+0mOqHsg=
+
+Name: res/drawable-xhdpi/splash_0003.jpg
+SHA1-Digest: QuOVHKUwZ16DnYXsntQDdUf7IX8=
+
+Name: res/xml-mdpi/level002.xml
+SHA1-Digest: aTrpcueLnJR6HvNgdSPTLL5g/WM=
+
+Name: res/xml-hdpi/level027.xml
+SHA1-Digest: TpYr5o1hrnzgHOQUGotSMub9X+k=
+
+Name: res/xml-hdpi/level002.xml
+SHA1-Digest: Oph3z2MYSVtUv5Ks4aTr1uHWC5s=
+
+Name: res/drawable-xhdpi/splash_0015.jpg
+SHA1-Digest: 8Q8bNMytM00Vzi+LPWaGe1czB+Y=
+
+Name: res/xml-hdpi/level015.xml
+SHA1-Digest: kpEyLqvEHEkrvG0TGu7gZLtP4Cs=
+
+Name: res/drawable-xhdpi/splash_0051.jpg
+SHA1-Digest: 2KE2mj5Im/ZdNWleyNDkLnriS6U=
+
+Name: res/xml/config_puccini_wwe.xml
+SHA1-Digest: vyCeJWs2uqHalOTEd+KNGX/8mA4=
+
+Name: res/drawable-xhdpi/hole_anim_018.png
+SHA1-Digest: GL1HjneXZFONozYTrRrV8sWYOMY=
+
+Name: res/xml-hdpi/level004.xml
+SHA1-Digest: +XhtReWD2h/mlZWeE3vlvKGL7MY=
+
+Name: res/xml-mdpi/level008.xml
+SHA1-Digest: x+13W8JS3YIrE6GGIAoyhr2yefI=
+
+Name: res/xml-hdpi/level020.xml
+SHA1-Digest: K9FsBAKmJknKfuDYTap1Vil8qL8=
+
+Name: res/xml-hdpi/level032.xml
+SHA1-Digest: uyMM92sHpOz0S6ImeOdZ0KQUxWo=
+
+Name: res/xml-hdpi/level009.xml
+SHA1-Digest: nsDBSNcPgkFRGN8Zj5YLJva5EqA=
+
+Name: res/drawable-xhdpi/splash_0009.jpg
+SHA1-Digest: TCzLSZCYXgPMfNnhv1W3Awjj/MY=
+
+Name: res/xml-mdpi/level024.xml
+SHA1-Digest: x42q2BwjW0VWznZSqjwfsQPAqgE=
+
+Name: res/drawable-xhdpi/splash_0046.png
+SHA1-Digest: pjDa9BkpbPR1kw+w4kcefgwLgcE=
+
+Name: res/xml-xhdpi/level010.xml
+SHA1-Digest: P6dERYNDRdrOzhWgKZ/yoqRKmik=
+
+Name: res/xml-mdpi/level032.xml
+SHA1-Digest: Wsr4XvhAf6n0XgKZ6bS/89hGg4c=
+
+Name: res/xml-mdpi/level023.xml
+SHA1-Digest: 0N/cixYBd6Ja6ZKzb7v6DQ2838s=
+
+Name: res/drawable-xhdpi/hole_anim_008.jpg
+SHA1-Digest: lyVXV0s2xp5Hxv9rrg9yPTNwh4Y=
+
+Name: res/xml-mdpi/level015.xml
+SHA1-Digest: VljZguyafvWwXkXC1qs/huzGj9U=
+
+Name: res/drawable-xhdpi/splash_0012.jpg
+SHA1-Digest: hh2UL0q3VorEnZFtnKHzEbc21IM=
+
+Name: res/drawable-xhdpi/splash_0035.jpg
+SHA1-Digest: Okxtt6JQuPaIXXAdInclTHIu0ZY=
+
+Name: res/xml-hdpi/level008.xml
+SHA1-Digest: kzrpFSmkdLW02GzKzVe6Xv8M99o=
+
+Name: res/drawable-xhdpi/splash_0007.jpg
+SHA1-Digest: qMkOAEQV54Va/zv+NSQr3i1OSJ4=
+
+Name: res/drawable-xhdpi/splash_0002.jpg
+SHA1-Digest: Fg4iQUP33d2ci+Zxqae+uycxG4k=
+
+Name: res/xml-hdpi/level028.xml
+SHA1-Digest: FXpLyccnlc4QFSpBaTBIHqWGjrM=
+
+Name: res/xml-hdpi/level012.xml
+SHA1-Digest: lP2A8YJ5Hd+sErBM58/1OYaIGss=
+
+Name: res/drawable-xhdpi/splash_0034.jpg
+SHA1-Digest: w2awBvSeXn0P2gnc9TFf74EoT9c=
+
+Name: res/drawable-xhdpi/splash_0050.jpg
+SHA1-Digest: 6rb68FKWOY+ulj1ZtXg4z/LEhUI=
+
+Name: res/xml-hdpi/level026.xml
+SHA1-Digest: u8R6imZYj0gGV22hjyU5lgcvhT0=
+
+Name: res/drawable-xhdpi/icon_launcher_teeter.jpg
+SHA1-Digest: vVPiWlCbIILHxyPi9a1XtUoUPWY=
+
+Name: res/drawable-xhdpi/splash_0055.png
+SHA1-Digest: 6poN7cRfYqaV9nEMIympMp1C9w0=
+
+Name: res/drawable-xhdpi/splash_0008.jpg
+SHA1-Digest: KEamhNJiY5zkbi1Or+bV2v5FbRY=
+
+Name: res/xml-xhdpi/level016.xml
+SHA1-Digest: 2pUCx6Sowfcwk7iL9Ekxb5r+U+k=
+
+Name: res/drawable-xhdpi/splash_0031.jpg
+SHA1-Digest: U83xE8BX7cuVAjjP82a8X5CYzlU=
+
+Name: res/drawable-xhdpi/splash_0047.png
+SHA1-Digest: +tEGs6qUJmcG/gLBGIqw6fIMQg8=
+
+Name: res/xml-mdpi/level030.xml
+SHA1-Digest: 8dz76pmYs9qHL6Cm1LnrLXYcXQU=
+
+Name: res/xml-mdpi/level005.xml
+SHA1-Digest: 0r2Dx4MBpxs4vbeWiY6MjwSSUV4=
+
+Name: res/xml-hdpi/level021.xml
+SHA1-Digest: D0lyFcIbEUtG4xztIO4WC350ZGI=
+
+Name: res/raw/game_complete.ogg
+SHA1-Digest: PIE0wR+WrIaXZN37qPIscqeVbks=
+
+Name: res/xml-hdpi/level025.xml
+SHA1-Digest: t7r3KcEkWLbbK2LRaKRX9ZRJV/0=
+
+Name: res/drawable-xhdpi/splash_0041.jpg
+SHA1-Digest: arHLVqDWw8CHsnwR4kGrHcK6ybg=
+
+Name: res/drawable-xhdpi/hole_anim_020.png
+SHA1-Digest: x/uOz/M+2xB0m8ge4/aIFz8QXAo=
+
+Name: res/drawable-xhdpi/splash_0016.jpg
+SHA1-Digest: 3WOqvQJ3raefyWkZtrxIfJDBj0o=
+
+Name: res/drawable-xhdpi/splash_0020.jpg
+SHA1-Digest: 5zpE0r/TA8IjpREbicF7GasAOFk=
+
+Name: res/xml-hdpi/level022.xml
+SHA1-Digest: YoWbvnr13Y1sz5xKqiR4FbevklY=
+
+Name: res/drawable-xhdpi/hole_anim_004.jpg
+SHA1-Digest: XpqrMaGRqDTmmURgAa8TFVq+jvk=
+
+Name: res/drawable-xhdpi/splash_0032.jpg
+SHA1-Digest: Ov5c8F8Ft5aUP2a1o306SUEqykE=
+
+Name: res/xml/config_sapphire_wwe.xml
+SHA1-Digest: obIdBuIsief+dAZJ+2dbKHpEgDw=
+
+Name: res/xml/config_hd.xml
+SHA1-Digest: mK2vKVH/sW+f+2ATwHe6MCYc0EM=
+
+Name: res/drawable-xhdpi/hole_anim_003.jpg
+SHA1-Digest: 4IKDwUFQvkx3iSzSDqQH+M6s8Qw=
+
+Name: res/xml-xhdpi/level015.xml
+SHA1-Digest: tzN52YLsQzCq+V6fUBSIJ5v94+o=
+
+Name: res/xml-mdpi/level018.xml
+SHA1-Digest: 5QcPQtdtUtHjjy09DODpT2evx0w=
+
+Name: res/xml-xhdpi/level028.xml
+SHA1-Digest: zuO/4/HDRBgYF0bAMnIN2/irI54=
+
+Name: res/drawable-xhdpi/shadow_right.png
+SHA1-Digest: 0wq9uGgB6ckgjd8VSI+1rBXJbgw=
+
+Name: res/drawable-xhdpi/splash_0060.png
+SHA1-Digest: mSkSgtjSDd6DNdMCfPYDYeRNg+s=
+
+Name: res/xml-xhdpi/level014.xml
+SHA1-Digest: DVPAna6wa3ldEJOfcjesKEt+5XE=
+
+Name: res/xml-xhdpi/level032.xml
+SHA1-Digest: FISBVSBg/9nh0Kkebg5lqpU1zI8=
+
+Name: res/drawable-xhdpi/end.jpg
+SHA1-Digest: my6q7XiSvKIqk77olv2Q2yGLuOE=
+
+Name: res/xml-mdpi/level027.xml
+SHA1-Digest: 33EBZEfg4r9BNVpdlDoZCG0lbEc=
+
+Name: res/drawable-xhdpi/shadow_top.png
+SHA1-Digest: 1SSsp6Y0Sw0jpU/ClK+pUvzevB4=
+
+Name: res/xml-hdpi/level017.xml
+SHA1-Digest: 3tSAFExione8fRDjWe4zp7dR7KE=
+
+Name: res/drawable-xhdpi/splash_0001.jpg
+SHA1-Digest: 2sxu3LLAJl1AQhZ0WzvN46FuKSo=
+
+Name: res/xml-mdpi/level031.xml
+SHA1-Digest: ISulXV8QudIoSsWPDN1zmU/ThhE=
+
+Name: res/xml-xhdpi/level017.xml
+SHA1-Digest: FlYIORvYG2xRggPzl2cY5xgARY0=
+
+Name: res/drawable-xhdpi/facet.jpg
+SHA1-Digest: 5ECFQaMw5c4jiz9cJpn/WI91Y8w=
+
+Name: res/drawable-xhdpi/splash_0022.jpg
+SHA1-Digest: 1TrFzXnMcUPMMjWgRrfKA8SQU1k=
+
+Name: res/xml-hdpi/level006.xml
+SHA1-Digest: Pi3jsDD7ZIWxeF0tlVNk66zrZ/A=
+
+Name: res/xml-xhdpi/level002.xml
+SHA1-Digest: vPAeb1fFfb5HuJceCGrNve5SdiA=
+
+Name: res/xml-hdpi/level031.xml
+SHA1-Digest: g1FuO48K1Yd4NKDGmKC9c24c5OQ=
+
+Name: res/xml-mdpi/level021.xml
+SHA1-Digest: 4y1QTs9cmpmVviQR/7n6vE/qF1E=
+
+Name: res/drawable-xhdpi/splash_0023.jpg
+SHA1-Digest: cUq1yJng2yprTQ8dOw913VWQVoA=
+
+Name: res/xml-xhdpi/level019.xml
+SHA1-Digest: Q/s/yw/agitRpX8wmsdlVkgGC6A=
+
+Name: res/drawable-xhdpi/hole_anim_009.jpg
+SHA1-Digest: ake1gciQTNFuab91wu0kyk0aq+E=
+
+Name: res/xml-hdpi/level014.xml
+SHA1-Digest: UEsl1QggNcKSJSTrP8HxmKijJ4M=
+
+Name: res/xml-xhdpi/level027.xml
+SHA1-Digest: MqtZAknMgLXx6tAYleS/XTUhqDg=
+
+Name: res/xml-mdpi/level004.xml
+SHA1-Digest: PzTkLgs9NAeF7cjrIel5ZhQuE+Y=
+
+Name: res/drawable-xhdpi/splash_0057.png
+SHA1-Digest: ttOgmWOGhqN6PF9LB0l/xs0ZoPo=
+
+Name: res/drawable-xhdpi/hole_anim_014.jpg
+SHA1-Digest: oBaIOJXKuKBJ64GcZe89kXvHnno=
+
+Name: res/drawable-xhdpi/hole_anim_013.jpg
+SHA1-Digest: VoE8wm1xQlw+pHXScIrO03bScVE=
+
+Name: res/drawable-xhdpi/splash_0027.jpg
+SHA1-Digest: nuX7Ksd8aTFAtLWjJ04JQJKiwvE=
+
+Name: res/drawable-xhdpi/splash_bg.jpg
+SHA1-Digest: n2wm/lr1cGKl1QFtpaIH55wO8d4=
+
+Name: res/xml-mdpi/level012.xml
+SHA1-Digest: TITJjw3dXcEVckoKDBCCCM2tDzA=
+
+Name: res/xml-xhdpi/level007.xml
+SHA1-Digest: qjjlJJqomJm9luJXJFDUr6Yxf6I=
+
+Name: res/drawable-xhdpi/end_anim.png
+SHA1-Digest: f1yhLXFB+TVK6mb/bb9LzHLT+pU=
+
+Name: resources.arsc
+SHA1-Digest: k0/kUGJgYztgj4aj2zKMfS3zqbs=
+
+Name: res/drawable-xhdpi/splash_0006.jpg
+SHA1-Digest: d0Ko9mC//tKRUok0YxuiVXkj7nY=
+
+Name: res/raw/level_complete.ogg
+SHA1-Digest: 4hYMa7vUD/0bKV3h5P+kUZGDCgU=
+
+Name: res/xml-mdpi/level026.xml
+SHA1-Digest: PIESjcW1bZBPkjV8jF/EE8E38KA=
+
+Name: res/drawable-xhdpi/splash_0053.png
+SHA1-Digest: xVB0CNr5b7UD4qtZSteU/3N+eDE=
+
+Name: AndroidManifest.xml
+SHA1-Digest: ZTn2ErSJLWUw/7m9lDn2Afo+5mY=
+
+Name: res/drawable-xhdpi/ball.jpg
+SHA1-Digest: PsKC2BvIHe3kZCIBt9Lc82DZpbw=
+
+Name: res/xml-xhdpi/level001.xml
+SHA1-Digest: Om/NxMLAnDJJnHj8dQR8WB1nnyg=
+
+Name: res/drawable-xhdpi/shadow_bottom.png
+SHA1-Digest: Rj+NIdW79L45A1n42EnDFF6nhBM=
+
+Name: res/xml-hdpi/level018.xml
+SHA1-Digest: keG0qZ47krk3yDw+QI2pvmfBZIM=
+
+Name: res/xml-mdpi/level025.xml
+SHA1-Digest: ddpOAfvLbRLYetsVKFGFxHd7z04=
+
+Name: res/xml-mdpi/level014.xml
+SHA1-Digest: A7+2OmpDuqQLVIuHOLaQk/O6S1o=
+
+Name: res/xml-xhdpi/level029.xml
+SHA1-Digest: Saaev56dLvgL0Ubke1V0wqIEaKg=
+
+Name: res/drawable-xhdpi/teeter_bar_shadow.9.png
+SHA1-Digest: AikwzU0C8VMIkmzjqpccXkWxECc=
+
+Name: res/xml-hdpi/level019.xml
+SHA1-Digest: KAQXUq6eyum3DBX7MreKUTYXsdU=
+
+Name: res/xml-hdpi/level029.xml
+SHA1-Digest: EA+2yxVRmh0OiAzhKB+JWE4Y1Bc=
+
+Name: res/xml-hdpi/level016.xml
+SHA1-Digest: R8zxVAKEYn67tRPGAS5OfnYDoKM=
+
+Name: res/drawable-xhdpi/splash_0026.jpg
+SHA1-Digest: o4YUq/2hl+3Zps6ntDKSd6EOUQ0=
+
+Name: classes.dex
+SHA1-Digest: 88pR6UJYft1qU37VvWJ2xN189Qc=
+
+Name: res/xml/config_flyer_wwe.xml
+SHA1-Digest: uC/dorWo3bHoVyLo45UlspBVm/4=
+
+Name: res/drawable-xhdpi/splash_0025.jpg
+SHA1-Digest: 4QzhrgukUMBjxpkf6IB9qfeaENM=
+
+Name: res/xml-mdpi/level017.xml
+SHA1-Digest: OnCvmEQbEj44IN3MGAmYEpnoL3E=
+
+Name: res/drawable-xhdpi/hole_anim_011.jpg
+SHA1-Digest: tBfOYZ2I+jh0g/mDPvPe/ugbvxw=
+
+Name: res/xml-hdpi/level024.xml
+SHA1-Digest: 1jkfzpjygU0VAfeskeSIkvZY79w=
+
+Name: res/xml-xhdpi/level026.xml
+SHA1-Digest: uvD9UL9BWjZF5sQYVRsng3DZ6oQ=
+
+Name: res/xml/config_wvga.xml
+SHA1-Digest: f9vT7giAqsdOWxdUaTYarT84cfE=
+
+Name: res/drawable-xhdpi/splash_0056.png
+SHA1-Digest: Op7hz7kKJo8i8JdstbA/UDo326Q=
+
+Name: res/xml-hdpi/level007.xml
+SHA1-Digest: dK8Zgv9iwyVQVehX9jA0VHjpuJk=
+
+Name: res/xml-hdpi/level001.xml
+SHA1-Digest: 8NZULOUTrwg7cgZhddATA3C9irU=
+
+Name: res/drawable-xhdpi/splash_0011.jpg
+SHA1-Digest: 6mrIqLoqYlzCz1cU8hY77w2wWFg=
+
+Name: res/xml-hdpi/level005.xml
+SHA1-Digest: WRJ3ziP85tjVbRXUwacgFyDk3dU=
+
+Name: res/xml-xhdpi/level012.xml
+SHA1-Digest: oIRdVl8RrtmtEeiefW9l5jqXRUM=
+
+Name: res/drawable-xhdpi/splash_0059.png
+SHA1-Digest: FkqbrVU0Uv8aadQm1VtfpU9zx/c=
+
+Name: res/xml-xhdpi/level008.xml
+SHA1-Digest: NHaiB5mMD7tmPuDXCyEuNF1tdyk=
+
+Name: res/xml-mdpi/level001.xml
+SHA1-Digest: 1uFXi2BeR5LX+s4iH+A/JyhDz64=
+
+Name: res/xml-xhdpi/level011.xml
+SHA1-Digest: MqQOFzy+67W9o+mH1UIopOpUCB8=
+
+Name: res/drawable-xhdpi/splash_0010.jpg
+SHA1-Digest: A0IUYni5Y690LqUXNRxY92/4riA=
+
+Name: res/xml-xhdpi/level005.xml
+SHA1-Digest: yhkUw7mmrJBYHe4hYezxsxbaxu8=
+
+Name: res/drawable-xhdpi/hole_anim_002.jpg
+SHA1-Digest: LiQjC/XykpcT4+2nFuu5vSaoiGY=
+
+Name: res/drawable-xhdpi/hole_anim_010.jpg
+SHA1-Digest: cdEv92RHq1cDoGYEsz9kWJraA1o=
+
+Name: res/drawable-xhdpi/splash_0044.png
+SHA1-Digest: RPyN3FVCm2QcJwhARzhjovFRaiU=
+
+Name: res/drawable-xhdpi/splash_0014.jpg
+SHA1-Digest: rOHoZWlMKBjuY/yt3bNUe1uU7MM=
+
+Name: res/drawable-xhdpi/splash_0019.jpg
+SHA1-Digest: EoKE4RZHYpSh99Oglh335eCbpnM=
+
+Name: res/drawable-xhdpi/splash_0013.jpg
+SHA1-Digest: fvrXRYUT3qekZxS+0pbTc69rpgQ=
+
+Name: res/xml-hdpi/level010.xml
+SHA1-Digest: NKaAc+HAbNiglo5z9PTLH7h/W04=
+
+Name: res/xml-hdpi/level011.xml
+SHA1-Digest: RLBkGEgTOfu5o3rh+diuJ5fN33c=
+
+Name: res/drawable-xhdpi/shadow_left.png
+SHA1-Digest: WgzoDrP+CKavktPyxj5cTt3UYfE=
+
+Name: res/xml-mdpi/level029.xml
+SHA1-Digest: NQ+tO1BC1wrI7Gkx231QUzvX394=
+
+Name: res/xml-mdpi/level011.xml
+SHA1-Digest: 5ycGEGjM/Omy1USy7JcBxURXDx8=
+
+Name: res/xml-xhdpi/level003.xml
+SHA1-Digest: XtDVAIOUH/zf5YrLEGPjh0bXVr0=
+
+Name: res/xml-xhdpi/level023.xml
+SHA1-Digest: xtAwWHT7J03Kil3u8o+U0Iqfis8=
+
+Name: res/drawable-xhdpi/splash_0005.jpg
+SHA1-Digest: 47C7CAVuWsKSc10rh8fwe3JwNd4=
+
+Name: res/drawable-xhdpi/splash_0058.png
+SHA1-Digest: kXX61O0sOc+WzhNtXBAOoI8KD5w=
+
+Name: res/xml-xhdpi/level009.xml
+SHA1-Digest: j3TQZgqrW1pkaBBnSa6FC7LwsXE=
+
+Name: res/xml-xhdpi/level013.xml
+SHA1-Digest: Pt40Apcd2x+LzGNeUEBxuymJSnc=
+
+Name: res/xml/config_dream_wwe.xml
+SHA1-Digest: VN0FEN1/JVCjb/EFCR2+OH+37Uo=
+
+Name: res/xml-hdpi/level023.xml
+SHA1-Digest: sbGElvQoaTLacmJQRn6UxTeYuPY=
+
+Name: res/drawable-xhdpi/splash_0029.jpg
+SHA1-Digest: g0a0KBUXdRrY94TB/EnHKipCCXs=
+
+Name: res/drawable-xhdpi/hole_anim_019.png
+SHA1-Digest: x2PQVPV8j+rzO6XL0milBLDWk+4=
+
+Name: res/xml-hdpi/level013.xml
+SHA1-Digest: jSMWVuIO5ShAWtAUukK4+a49QmY=
+
+Name: res/xml-hdpi/level030.xml
+SHA1-Digest: Bdhzt4z040Iq3oE0r7Ikwbb1/sM=
+
+Name: res/xml-mdpi/level028.xml
+SHA1-Digest: z9adpHnYo07sMYi7wZgq39Sgey4=
+
+Name: res/drawable-xhdpi/splash_0049.jpg
+SHA1-Digest: bEWOyOn9VrJLIIpDRiKAb125qZw=
+
+Name: res/xml-mdpi/level006.xml
+SHA1-Digest: qxEvkoL8RLUvxR97K50KFwHt0zw=
+
+Name: res/drawable-xhdpi/splash_0004.jpg
+SHA1-Digest: ALTfTK8GuqooMfIc4i5j2Z0xu4k=
+
+Name: res/drawable-xhdpi/splash_0052.png
+SHA1-Digest: cRz5VTRVtSDAFv4quzcU8zfCwVM=
+
+Name: res/xml-mdpi/level019.xml
+SHA1-Digest: 88y3Iig1QsL3FzJDMvcRs79O0cg=
+
+Name: res/drawable-xhdpi/splash_0030.jpg
+SHA1-Digest: vqCfbuu9kuCca9kFW57APzZennI=
+
+Name: res/xml-xhdpi/level006.xml
+SHA1-Digest: 72DHUuauHF0eBPZIDU3F/6tVRSk=
+
+Name: res/xml/config_click_wwe.xml
+SHA1-Digest: wMud+fuIMctsGNaKxvparijDsTo=
+
+Name: res/xml-hdpi/level003.xml
+SHA1-Digest: 1BTE1cnwntoAWGbr8D86IsdWTU8=
+
+Name: res/xml-mdpi/level022.xml
+SHA1-Digest: hZgJP8nUVv0UjkIRSCi7zvouFMo=
+
+Name: res/xml/config_fullhd.xml
+SHA1-Digest: hAeA6vL44a2s1T7dyG7TEb4ogAQ=
+
+Name: res/drawable-xhdpi/splash_0033.jpg
+SHA1-Digest: IACwMffw1nF+sgr4sidAs3oC3/o=
+
+Name: res/drawable-xhdpi/splash_0037.jpg
+SHA1-Digest: QiUf4j7pkQJrAVp6C3AMlQLS9nM=
+
+Name: res/xml-mdpi/level007.xml
+SHA1-Digest: HWbUaP6rRqt7xkYc/C1VfRypqlQ=
+
+Name: res/xml-xhdpi/level024.xml
+SHA1-Digest: 47mM8GZURfaNn8uB6mBeTbVvcgM=
+
+Name: res/drawable-xhdpi/splash_0028.jpg
+SHA1-Digest: LyFpW0GXcry0qUFkUbdHJpxeDAM=
+
+Name: res/layout/layout02.xml
+SHA1-Digest: LrIj+avuWKYn13G1Yd/SKx9B8KU=
+
+Name: res/xml-xhdpi/level018.xml
+SHA1-Digest: WjmUfgd+mm33yjLw9ta37QlbNRc=
+
+Name: res/xml-xhdpi/level025.xml
+SHA1-Digest: bwtnaU71D6qvm06q36zDx8N2EqE=
+
+Name: res/drawable-xhdpi/maze.jpg
+SHA1-Digest: cdhVwoUQXXRlq587KvGKMPEr4z4=
+
+Name: res/xml-mdpi/level003.xml
+SHA1-Digest: dJpbyvZWGHoHgoPJ/8r+zpgQWr0=
+

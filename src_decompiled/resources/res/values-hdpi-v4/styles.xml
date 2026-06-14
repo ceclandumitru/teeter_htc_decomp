@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme" parent="@android:style/Theme.NoTitleBar.Fullscreen">
+        <item name="?0x2010037">false</item>
+        <item name="?0x2010038">#ff000000</item>
+    </style>
+    <style name="Theme.FullScreen" parent="@style/Theme">
+        <item name="android:windowBackground">@drawable/splash_bg</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

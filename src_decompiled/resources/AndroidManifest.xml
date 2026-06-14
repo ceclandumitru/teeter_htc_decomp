@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="111351810"
+    android:versionName="1.1.2220402125.459176.246117"
+    package="com.htc.android.teeter">
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-sdk android:minSdkVersion="16"/>
+    <application
+        android:label="@string/htc_private_app"
+        android:icon="@drawable/icon_launcher_teeter"
+        android:description="0x20400c2"
+        allowSkinChange="true">
+        <activity
+            android:theme="@style/Theme"
+            android:label="@string/htc_private_app"
+            android:name="CCoverActivity"
+            android:screenOrientation="landscape"
+            android:configChanges="screenSize|orientation">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/Theme"
+            android:label="@string/htc_private_app"
+            android:name="CTeeterActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="landscape"
+            android:configChanges="screenSize|orientation"/>
+        <meta-data
+            android:name="android.app.default_searchable"
+            android:value="*"/>
+    </application>
+    <HTC-SDK
+        version="4.61"
+        senseVersion="Sense 4.5"/>
+</manifest>

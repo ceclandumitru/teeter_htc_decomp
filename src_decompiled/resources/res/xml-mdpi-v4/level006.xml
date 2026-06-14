@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<level>
+    <begin
+        x="48"
+        y="277"/>
+    <end
+        x="48"
+        y="38"/>
+    <walls count="3">
+        <wall
+            left="75"
+            top="156"
+            right="478"
+            bottom="161"/>
+        <wall
+            left="1"
+            top="238"
+            right="405"
+            bottom="243"/>
+        <wall
+            left="1"
+            top="74"
+            right="405"
+            bottom="79"/>
+    </walls>
+    <holes count="11">
+        <hole
+            x="240"
+            y="298"/>
+        <hole
+            x="381"
+            y="271"/>
+        <hole
+            x="360"
+            y="189"/>
+        <hole
+            x="225"
+            y="215"/>
+        <hole
+            x="120"
+            y="133"/>
+        <hole
+            x="390"
+            y="133"/>
+        <hole
+            x="24"
+            y="108"/>
+        <hole
+            x="390"
+            y="51"/>
+        <hole
+            x="90"
+            y="189"/>
+        <hole
+            x="262"
+            y="108"/>
+        <hole
+            x="135"
+            y="24"/>
+    </holes>
+</level>
